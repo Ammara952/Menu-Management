@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Dine | Exquisite Culinary Experience</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="logo-text" href="index.html">Lumina<span style="color: white;">Dine</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu-section">Menu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="cart.html">Cart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="admin/login.html"><i class="fas fa-user-shield"></i>
+                            Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 hero-content animate-up">
+                    <h1 class="header-reveal">Taste the Art of <span style="color: var(--primary-color);">Fine
+                            Dining</span></h1>
+                    <p>Experience a symphony of flavors crafted by world-class chefs. Every dish tells a story of
+                        passion, tradition, and innovation.</p>
+                    <div class="d-flex gap-3">
+                        <a href="#menu-section" class="btn-primary-custom">Explore Menu</a>
+                        <a href="#" class="btn btn-outline-light rounded-pill px-4 py-2">Book a Table</a>
+                    </div>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <div class="hero-img-container" style="position: relative;">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=1000"
+                            alt="Special Dish" class="img-fluid rounded-4 shadow-lg animate-up"
+                            style="border: 1px solid var(--glass-border);">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Filter Section -->
+    <section id="menu-section" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-4 mb-3">Chef's Curated Menu</h2>
+                <div class="mx-auto" style="width: 80px; height: 3px; background: var(--primary-color);"></div>
+            </div>
+
+            <div class="row mb-4 justify-content-center">
+                <div class="col-md-6">
+                    <div class="input-group glass rounded-pill p-1">
+                        <span class="input-group-text bg-transparent border-0 text-muted ps-3"><i
+                                class="fas fa-search"></i></span>
+                        <input type="text" id="menuSearch"
+                            class="form-control bg-transparent border-0 text-white shadow-none"
+                            placeholder="Search for your favorite dish...">
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-filter" id="categoryTabs">
+                <button class="filter-btn active" data-category="All">All Items</button>
+                <!-- Categories will be injected here -->
+            </div>
+
+            <div class="row g-4" id="menuGrid">
+                <!-- Menu items will be injected here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Floating Action Button -->
+    <a href="cart.html" class="cart-float">
+        <i class="fas fa-shopping-basket"></i>
+        <span class="cart-count" id="cartBadge">0</span>
+    </a>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4">
+                    <a class="logo-text mb-3 d-block" href="#">Lumina<span>Dine</span></a>
+                    <p class="text-muted">Elevating the culinary landscape with premium ingredients and masterful
+                        preparation. Join us for an unforgettable dining journey.</p>
+                    <div class="social-links mt-4">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 offset-lg-1">
+                    <h5 class="mb-4">Quick Links</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">History</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Our Chefs</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Sustainability</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="mb-4">Services</h5>
+                    <ul class="list-unstyled text-muted">
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Dining</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Delivery</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Catering</a></li>
+                        <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Events</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <p class="text-muted small">Subscribe to receive updates on our seasonal collections.</p>
+                    <div class="input-group glass p-1">
+                        <input type="email" class="form-control bg-transparent border-0 text-white shadow-none"
+                            placeholder="Email Address">
+                        <button class="btn btn-primary-custom" style="padding: 5px 15px;">Join</button>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-5" style="border-color: var(--glass-border);">
+            <div class="text-center text-muted small">
+                &copy; 2026 Lumina Dine. Crafted with passion for fine cuisine.
+                <br>
+                <button onclick="db.resetSystem()" class="btn btn-link btn-sm text-muted text-decoration-none mt-2"
+                    style="font-size: 10px;">Reset System Cache</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- App Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
